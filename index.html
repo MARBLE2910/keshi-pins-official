@@ -1,98 +1,546 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#171717">
-<meta name="description" content="消しピンズの公式情報サイト。ルール、ランク、大会情報、ランキングを掲載。">
-<title>消しピンズ｜OFFICIAL SITE</title>
-<style>
-:root{--ink:#171717;--paper:#f4f2ec;--red:#e63b30;--muted:#777;--line:#d9d6ce;--white:#fff;--green:#314b38;--gold:#c7a65a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,"Noto Sans JP","Yu Gothic",Meiryo,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.topline{height:7px;background:var(--red)}header{position:sticky;top:0;z-index:20;background:rgba(244,242,236,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.navwrap{max-width:1240px;margin:auto;padding:0 5vw;height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:1000;letter-spacing:.05em}.brand-mark{width:38px;height:38px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:22px;transform:rotate(-7deg)}.brand small{display:block;font-size:9px;letter-spacing:.22em;margin-top:1px}nav{display:flex;gap:25px;font-size:11px;font-weight:900;letter-spacing:.08em}nav a{padding:10px 0;position:relative}nav a:after{content:"";position:absolute;left:0;bottom:2px;width:0;height:2px;background:var(--red);transition:.2s}nav a:hover:after{width:100%}.menu{display:none;background:none;border:0;font-size:25px}.hero{background:#171717;color:#fff;position:relative;overflow:hidden;min-height:570px;display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 42px,#ffffff08 43px 44px)}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #555;border-radius:50%;right:8%;top:10%;box-shadow:0 0 0 34px #ffffff06,0 0 0 88px #ffffff05}.hero-inner{position:relative;z-index:2;width:100%;max-width:1240px;margin:auto;padding:80px 8vw;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.kicker,.eyebrow{font-size:10px;color:var(--red);font-weight:1000;letter-spacing:.24em}.hero .kicker{color:#ff766d}.hero h1{font-size:clamp(54px,8vw,104px);line-height:.98;letter-spacing:-.065em;margin:20px 0;font-weight:1000}.hero h1 span{color:var(--red)}.hero p{font-size:14px;color:#c9c9c9;line-height:2;max-width:470px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border:1px solid #777;font-size:11px;font-weight:900;letter-spacing:.08em;transition:.2s}.btn.red{background:var(--red);border-color:var(--red);color:white}.btn:hover{transform:translateY(-3px)}.hero-stamp{justify-self:center;width:190px;height:190px;border:8px solid var(--red);border-radius:50%;display:grid;place-items:center;text-align:center;transform:rotate(12deg);font-weight:1000}.hero-stamp strong{font-size:34px;line-height:1.05}.hero-stamp small{display:block;font-size:9px;letter-spacing:.2em;margin-top:8px}.hero-index{position:absolute;bottom:22px;right:5vw;color:#888;font-size:9px;letter-spacing:.2em}.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font-size:10px;font-weight:900;letter-spacing:.18em}.ticker span{display:inline-block;animation:marquee 28s linear infinite}@keyframes marquee{to{transform:translateX(-50%)}}
-section{padding:82px 8vw}.section-inner{max-width:1120px;margin:auto}.section-head{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:34px}.section-head h2{font-size:clamp(32px,5vw,54px);line-height:1.1;letter-spacing:-.05em;margin:9px 0 0}.section-note{font-size:12px;color:var(--muted);line-height:1.9;max-width:280px;margin:0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:stretch}.about-copy{font-size:14px;line-height:2.2;color:#454545}.about-copy strong{color:#171717}.feature-card{background:#171717;color:white;min-height:270px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.feature-card:after{content:"K";position:absolute;right:12px;bottom:-70px;font-size:260px;font-weight:1000;color:#ffffff0d;line-height:1}.feature-card .number{font-size:10px;color:#ff766d;letter-spacing:.2em}.feature-card h3{font-size:30px;line-height:1.2;margin:15px 0;position:relative;z-index:1}.feature-card p{font-size:11px;color:#aaa;position:relative;z-index:1}.rules{background:#e9e6de}.rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.rule{background:var(--paper);padding:25px;border-top:4px solid var(--red);min-height:185px}.rule .num{font-size:10px;color:var(--red);font-weight:1000;letter-spacing:.15em}.rule h3{font-size:18px;margin:17px 0 8px}.rule p{font-size:12px;color:#666;line-height:1.9;margin:0}.events{background:#171717;color:white}.events .section-note{color:#aaa}.event-row{border-top:1px solid #444;padding:22px 0;display:grid;grid-template-columns:145px 1fr auto;gap:18px;align-items:center}.event-date{font-size:11px;color:#ff766d;font-weight:900}.event-row h3{font-size:18px;margin:0 0 5px}.event-row p{margin:0;color:#bbb;font-size:12px}.event-row .subnote{margin-top:7px;color:#ff9a92}.tag{font-size:9px;border:1px solid #666;padding:6px 10px;letter-spacing:.1em}.small-note{font-size:10px;color:#999;margin-top:14px}.rank-section{background:#e9e6de}.rank-intro{font-size:12px;color:#666;margin:-12px 0 20px}.rank-list{background:var(--paper);padding:0 25px}.rank-row{display:grid;grid-template-columns:65px 1fr 80px;align-items:center;padding:17px 0;border-bottom:1px solid var(--line)}.rank-row:last-child{border:0}.rank-no{font-size:24px;font-weight:1000;color:#aaa}.rank-row:first-child .rank-no{color:var(--red)}.rank-name{font-size:15px;font-weight:900}.rank-label{font-size:10px;color:#888}.rank-place{text-align:right;font-size:12px;font-weight:900}.rank-ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:20px}.rank-ladder span{background:#fff;border:1px solid var(--line);border-left:3px solid var(--red);padding:10px 6px;text-align:center;font-size:11px;font-weight:900}.rank-caption{font-size:11px;color:#777;margin:12px 0 0}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="消しピンズは、消しピンを楽しみ、試合や大会、ランク制度を運営する団体です。団体紹介、消しピンのルール、月間大会、ランク、ランキングを掲載しています。">
+  <title>消しピンズ｜消しピンを楽しむ団体の公式サイト</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #191919;
+      --paper: #f4f1e9;
+      --paper-deep: #e9e5db;
+      --red: #df3e32;
+      --red-dark: #a92a24;
+      --muted: #706f6a;
+      --line: #d8d2c6;
+      --white: #fffefa;
+      --green: #26362c;
+      --gold: #c7a65a;
+      --content: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+    .topline { height: 6px; background: var(--red); }
+    .site-header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(244,241,233,.97);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .nav-wrap {
+      width: min(100% - 48px, var(--content)); height: 76px; margin: auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 28px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 900; letter-spacing: .04em; flex-shrink: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; display: grid; place-items: center;
+      color: white; background: var(--red); font-size: 21px; font-weight: 900;
+      transform: rotate(-6deg); box-shadow: 3px 3px 0 var(--ink);
+    }
+    .brand-name { display: block; font-size: 17px; line-height: 1.2; }
+    .brand-sub { display: block; margin-top: 4px; color: var(--muted); font-size: 8px; letter-spacing: .22em; }
+    .main-nav { display: flex; align-items: center; gap: clamp(13px, 2vw, 26px); }
+    .main-nav a { position: relative; padding: 10px 0; font-size: 10px; font-weight: 900; letter-spacing: .08em; white-space: nowrap; }
+    .main-nav a::after { content: ""; position: absolute; left: 0; bottom: 3px; width: 0; height: 2px; background: var(--red); transition: width .2s ease; }
+    .main-nav a:hover::after { width: 100%; }
+    .menu-button { display: none; border: 1px solid var(--line); background: transparent; width: 42px; height: 42px; font-size: 22px; cursor: pointer; }
 
-.rank-badges{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:24px}
-.rank-badge{--metal:#a96c3d;--light:#e0aa70;--dark:#59351f;--glow:#a96c3d;position:relative;min-height:174px;background:linear-gradient(160deg,#fff 0%,#f2efe8 100%);border:1px solid #d5d0c5;padding:14px 7px 13px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;overflow:hidden;isolation:isolate}
-.rank-badge:before{content:"";position:absolute;inset:7px;border:1px solid #e4dfd5;pointer-events:none}
-.rank-badge:after{content:"";position:absolute;left:18%;right:18%;bottom:39px;height:1px;background:linear-gradient(90deg,transparent,var(--glow),transparent);opacity:.55}
-.rank-badge svg{width:116px;height:112px;overflow:visible;filter:drop-shadow(0 5px 2px #0002);position:relative;z-index:1}
-.rank-badge b{font-size:12px;letter-spacing:.06em;position:relative;z-index:2}
-.rank-badge .tier-note{font-size:8px;letter-spacing:.18em;color:#89847a;margin-top:-7px}
-.rank-badge.silver{--metal:#929da5;--light:#e5ebef;--dark:#4f5c66;--glow:#9daeb9}
-.rank-badge.gold{--metal:#b88724;--light:#f8dc83;--dark:#705018;--glow:#d7a832}
-.rank-badge.platinum{--metal:#398d8a;--light:#b9e8dc;--dark:#205653;--glow:#58bdb1}
-.rank-badge.diamond{--metal:#367db5;--light:#c4edff;--dark:#17466f;--glow:#64c8f2}
-.rank-badge.elite{--metal:#7256a0;--light:#d8c4ff;--dark:#39275f;--glow:#9e7bda}
-.rank-badge.champion{--metal:#b94e3b;--light:#ffc0a6;--dark:#68251f;--glow:#e46c4e}
-.rank-badge.unreal{--metal:#257f8a;--light:#b6ffff;--dark:#123c50;--glow:#4ad6d1}
-.rank-badge.admin{--metal:#c29a36;--light:#fff1b3;--dark:#654514;--glow:#f2cf63}
-.rank-badge:hover svg{transform:translateY(-3px) scale(1.035);filter:drop-shadow(0 8px 3px #0003)}
-.rank-badge svg{transition:transform .18s,filter .18s}
-.rank-caption{font-size:11px;color:#777;margin:14px 0 0}
-@media(max-width:760px){.navwrap{height:66px;padding:0 6vw}nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--paper);padding:18px 7vw;flex-direction:column;gap:8px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero-inner{grid-template-columns:1fr;padding:65px 7vw 95px}.hero{min-height:590px}.hero-stamp{width:115px;height:115px;border-width:5px;justify-self:end;margin-right:5px}.hero-stamp strong{font-size:22px}.hero-stamp small{font-size:7px}.hero:after{width:300px;height:300px;right:-120px;top:40%}section{padding:65px 7vw}.section-head{display:block}.section-note{margin-top:15px}.about-grid,.rule-grid,.news-grid{grid-template-columns:1fr}.feature-card{min-height:230px}.event-row{grid-template-columns:95px 1fr;gap:10px}.event-row .tag{grid-column:2;justify-self:start}.rank-ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.rank-badges{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rank-badge{min-height:145px}.rank-badge svg{width:94px;height:92px}.minister-card{grid-template-columns:1fr}.pear-seal{width:105px;height:105px}.rank-list{padding:0 14px}.rank-row{grid-template-columns:45px 1fr 55px}footer{flex-direction:column;align-items:flex-start}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker span{animation:none}}
+    .hero {
+      min-height: 570px; position: relative; overflow: hidden; display: flex; align-items: center;
+      color: white; background: #171717;
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0;
+      background: repeating-linear-gradient(135deg, transparent 0 43px, #ffffff08 44px 45px);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: ""; position: absolute; width: min(43vw, 510px); aspect-ratio: 1;
+      right: 7%; top: 8%; border: 1px solid #ffffff35; border-radius: 50%;
+      box-shadow: 0 0 0 32px #ffffff08, 0 0 0 82px #ffffff05;
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative; z-index: 1; width: min(100% - 48px, var(--content));
+      margin: auto; padding: 78px 0 92px; display: grid;
+      grid-template-columns: 1.25fr .75fr; gap: 42px; align-items: center;
+    }
+    .eyebrow { color: var(--red); font-size: 10px; font-weight: 900; letter-spacing: .23em; }
+    .hero .eyebrow { color: #ff8178; }
+    .hero h1 { margin: 18px 0 22px; font-size: clamp(54px, 8vw, 100px); line-height: 1.03; letter-spacing: -.07em; font-weight: 1000; }
+    .hero h1 span { color: var(--red); }
+    .hero-copy { max-width: 560px; margin: 0; color: #d2d0cb; font-size: 14px; line-height: 2.15; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button-link {
+      display: inline-flex; min-height: 46px; align-items: center; justify-content: center;
+      padding: 11px 20px; border: 1px solid #858585; color: white;
+      font-size: 11px; font-weight: 900; letter-spacing: .06em; transition: transform .2s, background .2s;
+    }
+    .button-link.primary { border-color: var(--red); background: var(--red); }
+    .button-link:hover { transform: translateY(-2px); }
+    .hero-stamp {
+      justify-self: center; width: 190px; aspect-ratio: 1; border: 7px solid var(--red);
+      border-radius: 50%; display: grid; place-items: center; text-align: center;
+      font-weight: 900; transform: rotate(9deg); box-shadow: 0 0 0 7px #ffffff10, inset 0 0 0 1px #ffffff55;
+    }
+    .hero-stamp strong { display: block; font-size: 31px; line-height: 1.08; letter-spacing: -.04em; }
+    .hero-stamp small { display: block; margin-top: 9px; color: #c9c4ba; font-size: 8px; letter-spacing: .2em; }
+    .hero-index { position: absolute; z-index: 1; right: 28px; bottom: 18px; color: #8d8a84; font-size: 9px; letter-spacing: .16em; }
+    .ticker { overflow: hidden; white-space: nowrap; padding: 10px 0; color: white; background: var(--red); font-size: 10px; font-weight: 900; letter-spacing: .16em; }
+    .ticker-track { display: inline-block; min-width: 200%; animation: ticker 32s linear infinite; }
+    @keyframes ticker { to { transform: translateX(-50%); } }
 
-/* Lower-page sections: restore the designed finish */
-.minister{background:#e5e1d7;position:relative;overflow:hidden}
-.minister:before{content:"OFFICIAL OFFICE";position:absolute;right:-24px;top:42px;font-size:clamp(42px,9vw,112px);font-weight:1000;letter-spacing:.08em;color:#17171708;white-space:nowrap;pointer-events:none}
-.minister-card{position:relative;display:grid;grid-template-columns:1fr 190px;gap:30px;align-items:center;min-height:250px;padding:38px 44px;background:linear-gradient(120deg,#202522,#303a31);color:#f7f3e9;border:1px solid #9b8550;box-shadow:0 12px 28px #17171718}
-.minister-card:before{content:"";position:absolute;inset:8px;border:1px solid #c9b47755;pointer-events:none}
-.minister-card .eyebrow{color:#d8bd76;letter-spacing:.22em}
-.minister-card h3{font-size:clamp(34px,5vw,52px);letter-spacing:.08em;margin:8px 0 4px;color:#fff4d5}
-.minister-card p{font-size:12px;color:#d0d0c6;margin:8px 0 0;line-height:2}
-.pear-seal{width:154px;height:154px;border:2px solid #c6aa64;border-radius:50%;display:grid;place-items:center;text-align:center;color:#f4e3b1;justify-self:center;position:relative;transform:rotate(-7deg);box-shadow:inset 0 0 0 6px #c6aa641c,inset 0 0 0 9px #c6aa6455}
-.pear-seal:before,.pear-seal:after{content:"✦";position:absolute;color:#c6aa64;font-size:15px}.pear-seal:before{top:13px}.pear-seal:after{bottom:13px}
-.pear-seal strong{font-size:27px;line-height:1.15;letter-spacing:.12em}.pear-seal small{display:block;font-size:8px;letter-spacing:.2em;margin-top:7px;color:#d8bd76}
-#news{background:#f4f2ec}
-.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.news-card{min-height:175px;padding:24px;background:#fff;border:1px solid #dedbd2;border-top:3px solid var(--red);box-shadow:0 5px 16px #17171708}
-.news-card time{font-size:9px;font-weight:1000;letter-spacing:.16em;color:var(--red)}
-.news-card h3{font-size:17px;margin:14px 0 7px}.news-card p{font-size:11px;color:#777;line-height:1.9;margin:0}
-.join{background:#202020;color:#fff;text-align:center;padding:76px 8vw;position:relative;overflow:hidden}
-.join:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 38px,#ffffff08 39px 40px);pointer-events:none}
-.join>*{position:relative}.join .eyebrow{color:#ff766d}.join h2{font-size:clamp(30px,5.5vw,58px);letter-spacing:-.04em;margin:12px 0}.join p{font-size:13px;color:#c8c8c8;line-height:2;margin:0 0 22px}.join .btn{border-color:#e63b30;background:#e63b30;color:white}
-footer{background:#111;color:#f4f2ec;padding:27px 8vw;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:10px;letter-spacing:.12em}
-footer strong{font-size:16px;letter-spacing:.08em}footer div:last-child{color:#888}
-@media(max-width:760px){.minister-card{grid-template-columns:1fr;padding:28px 24px;text-align:center}.pear-seal{width:124px;height:124px}.pear-seal strong{font-size:23px}.news-grid{grid-template-columns:1fr}.join{padding:62px 7vw}}
+    section { padding: 82px 24px; }
+    .section-inner { width: min(100%, var(--content)); margin: auto; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 34px; }
+    .section-head h2 { margin: 8px 0 0; font-size: clamp(32px, 5vw, 52px); line-height: 1.15; letter-spacing: -.055em; }
+    .section-note { max-width: 330px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
 
-</style>
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 6%; align-items: stretch; }
+    .about-copy { color: #45443f; font-size: 14px; line-height: 2.2; }
+    .about-copy strong { color: var(--ink); }
+    .about-copy p { margin: 0 0 14px; }
+    .about-note { padding: 13px 16px; border-left: 3px solid var(--red); background: #fffefa; color: #666159; font-size: 11px; line-height: 1.9; }
+    .feature-card {
+      position: relative; min-height: 270px; overflow: hidden; padding: 28px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      color: white; background: #191919;
+    }
+    .feature-card::after { content: "K"; position: absolute; right: 8px; bottom: -82px; color: #ffffff0d; font-size: 280px; font-weight: 1000; line-height: 1; }
+    .feature-card .card-index { color: #ff8178; font-size: 9px; letter-spacing: .2em; font-weight: 900; }
+    .feature-card h3 { position: relative; z-index: 1; margin: 16px 0; font-size: clamp(24px, 3vw, 32px); line-height: 1.2; }
+    .feature-card p { position: relative; z-index: 1; margin: 0; color: #bdbbb5; font-size: 11px; }
+
+    .rules { background: var(--paper-deep); }
+    .rule-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .rule-card { min-height: 205px; padding: 24px; background: var(--white); border-top: 4px solid var(--red); box-shadow: 0 5px 18px #17171708; }
+    .rule-number { color: var(--red); font-size: 9px; font-weight: 900; letter-spacing: .16em; }
+    .rule-card h3 { margin: 16px 0 8px; font-size: 18px; line-height: 1.45; }
+    .rule-card p { margin: 0; color: #65625c; font-size: 12px; line-height: 1.95; }
+    .rules-caution { margin: 18px 0 0; color: #777168; font-size: 10px; line-height: 1.8; }
+
+    .tournaments { color: white; background: #191919; }
+    .tournaments .section-note { color: #b7b3aa; }
+    .tournament-list { border-top: 1px solid #454545; }
+    .tournament-row { display: grid; grid-template-columns: 145px 1fr 130px; align-items: center; gap: 20px; padding: 22px 0; border-bottom: 1px solid #454545; }
+    .tournament-period { color: #ff8178; font-size: 11px; font-weight: 900; }
+    .tournament-row h3 { margin: 0 0 5px; font-size: 19px; }
+    .tournament-row p { margin: 0; color: #c2beb6; font-size: 12px; }
+    .tournament-size { justify-self: end; padding: 6px 10px; border: 1px solid #666; color: #d9d4ca; font-size: 9px; letter-spacing: .1em; }
+    .tournament-footnote { margin: 16px 0 0; color: #a9a49b; font-size: 10px; line-height: 1.9; }
+
+    .ranking { background: var(--paper-deep); }
+    .ranking-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+    .leader-card { display: flex; align-items: center; gap: 16px; padding: 18px 20px; background: var(--white); border: 1px solid var(--line); }
+    .leader-place { width: 42px; height: 42px; display: grid; place-items: center; flex: 0 0 auto; color: white; background: var(--ink); font-weight: 900; }
+    .leader-card:first-child .leader-place { background: var(--red); }
+    .leader-meta small { display: block; color: var(--muted); font-size: 9px; letter-spacing: .12em; }
+    .leader-meta strong { display: block; font-size: 17px; }
+    .ranking-note { margin: 0 0 22px; color: #716d65; font-size: 10px; }
+    .rank-intro { margin: 0 0 16px; color: #666159; font-size: 12px; }
+    .rank-badges { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 13px; }
+    .rank-badge {
+      --metal: #a96c3d; --light: #e0aa70; --dark: #59351f; --glow: #a96c3d;
+      position: relative; min-height: 172px; padding: 13px 7px 12px; overflow: hidden; isolation: isolate;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px;
+      background: linear-gradient(160deg, #fffefa, #eeeae1); border: 1px solid #d5d0c5;
+    }
+    .rank-badge::before { content: ""; position: absolute; inset: 7px; border: 1px solid #e0dbd0; pointer-events: none; }
+    .rank-badge::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: 37px; height: 1px; background: linear-gradient(90deg, transparent, var(--glow), transparent); opacity: .6; }
+    .rank-badge svg { position: relative; z-index: 1; width: 116px; height: 108px; overflow: visible; filter: drop-shadow(0 5px 2px #0002); transition: transform .18s, filter .18s; }
+    .rank-badge:hover svg { transform: translateY(-3px) scale(1.035); filter: drop-shadow(0 8px 3px #0003); }
+    .rank-badge b { position: relative; z-index: 2; font-size: 12px; letter-spacing: .04em; }
+    .rank-badge .tier-note { margin-top: -7px; color: #89847a; font-size: 7px; letter-spacing: .14em; }
+    .rank-badge.silver { --metal: #929da5; --light: #e5ebef; --dark: #4f5c66; --glow: #9daeb9; }
+    .rank-badge.gold { --metal: #b88724; --light: #f8dc83; --dark: #705018; --glow: #d7a832; }
+    .rank-badge.platinum { --metal: #398d8a; --light: #b9e8dc; --dark: #205653; --glow: #58bdb1; }
+    .rank-badge.diamond { --metal: #367db5; --light: #c4edff; --dark: #17466f; --glow: #64c8f2; }
+    .rank-badge.elite { --metal: #7256a0; --light: #d8c4ff; --dark: #39275f; --glow: #9e7bda; }
+    .rank-badge.champion { --metal: #b94e3b; --light: #ffc0a6; --dark: #68251f; --glow: #e46c4e; }
+    .rank-badge.unreal { --metal: #257f8a; --light: #b6ffff; --dark: #123c50; --glow: #4ad6d1; }
+    .rank-badge.admin { --metal: #c29a36; --light: #fff1b3; --dark: #654514; --glow: #f2cf63; }
+    .rank-caption { margin: 14px 0 0; color: #716d65; font-size: 10px; line-height: 1.8; }
+
+    .minister { position: relative; overflow: hidden; background: #e4e0d5; }
+    .minister::before { content: "OFFICIAL OFFICE"; position: absolute; top: 32px; right: -24px; color: #17171708; font-size: clamp(44px, 9vw, 112px); font-weight: 1000; letter-spacing: .08em; white-space: nowrap; pointer-events: none; }
+    .minister-card {
+      position: relative; display: grid; grid-template-columns: 1fr 190px; gap: 30px; align-items: center;
+      min-height: 250px; padding: 38px 44px; color: #f7f3e9;
+      background: linear-gradient(120deg, #202722, #303a31); border: 1px solid #9b8550;
+      box-shadow: 0 12px 28px #17171718;
+    }
+    .minister-card::before { content: ""; position: absolute; inset: 8px; border: 1px solid #c9b47755; pointer-events: none; }
+    .minister-card .eyebrow { color: #d8bd76; }
+    .minister-card h3 { margin: 8px 0 4px; color: #fff4d5; font-size: clamp(34px, 5vw, 52px); letter-spacing: .08em; }
+    .minister-card p { margin: 8px 0 0; color: #d0d0c6; font-size: 12px; line-height: 2; }
+    .minister-seal {
+      position: relative; justify-self: center; width: 154px; aspect-ratio: 1; display: grid; place-items: center;
+      border: 2px solid #c6aa64; border-radius: 50%; color: #f4e3b1; text-align: center;
+      box-shadow: inset 0 0 0 6px #c6aa641c, inset 0 0 0 9px #c6aa6455; transform: rotate(-6deg);
+    }
+    .minister-seal::before, .minister-seal::after { content: "✦"; position: absolute; color: #c6aa64; font-size: 15px; }
+    .minister-seal::before { top: 13px; } .minister-seal::after { bottom: 13px; }
+    .minister-seal strong { display: block; font-size: 27px; line-height: 1.15; letter-spacing: .12em; }
+    .minister-seal small { display: block; margin-top: 7px; color: #d8bd76; font-size: 8px; letter-spacing: .18em; }
+    .minister-disclaimer { margin: 12px 0 0; color: #777168; font-size: 10px; }
+
+    .news { background: var(--paper); }
+    .news-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .news-card { min-height: 170px; padding: 23px; background: var(--white); border: 1px solid #dedbd2; border-top: 3px solid var(--red); box-shadow: 0 5px 16px #17171708; }
+    .news-card .news-label { color: var(--red); font-size: 9px; font-weight: 900; letter-spacing: .14em; }
+    .news-card h3 { margin: 13px 0 7px; font-size: 16px; line-height: 1.5; }
+    .news-card p { margin: 0; color: #777168; font-size: 11px; line-height: 1.9; }
+    .closing { position: relative; overflow: hidden; padding: 76px 24px; color: white; background: #202020; text-align: center; }
+    .closing::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(135deg, transparent 0 38px, #ffffff08 39px 40px); }
+    .closing-inner { position: relative; z-index: 1; }
+    .closing .eyebrow { color: #ff8178; }
+    .closing h2 { margin: 12px 0; font-size: clamp(30px, 5.5vw, 56px); letter-spacing: -.045em; }
+    .closing p { margin: 0 0 22px; color: #c8c8c8; font-size: 13px; line-height: 2; }
+    .closing .button-link { border-color: var(--red); background: var(--red); }
+    .site-footer { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 26px 24px; color: #f4f1e9; background: #111; font-size: 10px; letter-spacing: .08em; }
+    .site-footer strong { font-size: 16px; letter-spacing: .06em; }
+    .footer-note { color: #99958c; text-align: right; }
+
+    @media (max-width: 900px) {
+      .nav-wrap { width: min(100% - 36px, var(--content)); }
+      .main-nav { gap: 12px; }
+      .main-nav a { font-size: 9px; }
+      .rank-badges { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (max-width: 700px) {
+      html { scroll-padding-top: 70px; }
+      .nav-wrap { height: 66px; }
+      .menu-button { display: block; }
+      .main-nav {
+        display: none; position: absolute; top: 66px; left: 0; right: 0;
+        padding: 15px 24px 20px; background: var(--paper); border-bottom: 1px solid var(--line);
+        flex-direction: column; align-items: stretch; gap: 2px;
+      }
+      .main-nav.is-open { display: flex; }
+      .main-nav a { padding: 10px 0; font-size: 11px; }
+      .hero { min-height: 590px; }
+      .hero-inner { width: min(100% - 42px, var(--content)); padding: 58px 0 88px; grid-template-columns: 1fr; gap: 28px; }
+      .hero h1 { font-size: clamp(52px, 13vw, 78px); }
+      .hero-copy { font-size: 13px; }
+      .hero-stamp { width: 112px; justify-self: end; margin-right: 7px; border-width: 5px; }
+      .hero-stamp strong { font-size: 21px; }
+      .hero-stamp small { font-size: 7px; }
+      .hero::after { width: 300px; right: -120px; top: 40%; }
+      section { padding: 64px 21px; }
+      .section-head { display: block; margin-bottom: 26px; }
+      .section-note { margin-top: 13px; }
+      .about-grid, .rule-grid, .ranking-summary, .news-grid { grid-template-columns: 1fr; }
+      .feature-card { min-height: 220px; }
+      .tournament-row { grid-template-columns: 92px 1fr; gap: 9px 13px; }
+      .tournament-size { grid-column: 2; justify-self: start; }
+      .rank-badges { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .rank-badge { min-height: 142px; }
+      .rank-badge svg { width: 92px; height: 88px; }
+      .minister-card { grid-template-columns: 1fr; padding: 28px 23px; text-align: center; }
+      .minister-seal { width: 124px; }
+      .minister-seal strong { font-size: 23px; }
+      .closing { padding: 62px 21px; }
+      .site-footer { flex-direction: column; align-items: flex-start; }
+      .footer-note { text-align: left; }
+    }
+    @media (max-width: 390px) {
+      .rank-badges { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .brand-name { font-size: 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .ticker-track { animation: none; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
 <body>
-<div class="topline"></div>
-<header><div class="navwrap"><a class="brand" href="#home"><span class="brand-mark">消</span><span>消しピンズ<small>OFFICIAL SITE</small></span></a><button class="menu" aria-label="メニュー" aria-expanded="false" onclick="const n=document.querySelector('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav aria-label="メインメニュー"><a href="#about">ABOUT</a><a href="#rules">RULE</a><a href="#tournament">TOURNAMENT</a><a href="#ranking">RANKING</a><a href="#minister">MINISTER</a><a href="#news">NEWS</a></nav></div></header>
-<main>
-<section class="hero" id="home"><div class="hero-inner"><div><div class="kicker">THE OFFICIAL KESHIPINS SITE</div><h1>狙え。<br><span>弾け。</span><br>勝ち取れ。</h1><p>たったひとつの消しゴムから、勝負が始まる。<br>消しピンズのルール、大会、ランク情報をここに。</p><div class="hero-actions"><a class="btn red" href="#about">消しピンズを知る　→</a><a class="btn" href="#tournament">大会情報を見る</a></div></div><div class="hero-stamp"><div><strong>PLAY<br>HARD.</strong><small>KESHI PINS</small></div></div></div><div class="hero-index">OFFICIAL INFORMATION / 2026</div></section>
-<div class="ticker"><span> KESHIPINS OFFICIAL　●　AIM YOUR SHOT　●　RANK UP　●　MONTHLY TOURNAMENT　●　KESHIPINS OFFICIAL　●　AIM YOUR SHOT　●　RANK UP　●　MONTHLY TOURNAMENT　●　</span><span aria-hidden="true"> KESHIPINS OFFICIAL　●　AIM YOUR SHOT　●　RANK UP　●　MONTHLY TOURNAMENT　●　KESHIPINS OFFICIAL　●　AIM YOUR SHOT　●　RANK UP　●　MONTHLY TOURNAMENT　●　</span></div>
-<section id="about"><div class="section-inner"><div class="section-head"><div><div class="eyebrow">01 — ABOUT</div><h2>消しピンズとは。</h2></div><p class="section-note">消しゴムを使って競い合う、<br>読みと狙いが大切な勝負。</p></div><div class="about-grid"><div class="about-copy"><strong>消しピンズは、消しゴムを使って競い合うゲーム。</strong><br>プレーのルールを守りながら、試合や大会に挑戦しよう。クエストや大会でポイントを集め、全19段階のランクアップを目指そう。<br><br>このサイトでは、消しピンズの基本ルールや大会情報、ランキングなどを紹介します。</div><article class="feature-card"><span class="number">THE GAME / 001</span><h3>ONE ERASER.<br>ONE SHOT.<br>YOUR CHALLENGE.</h3><p>自分だけの一手で、勝負に挑もう。</p></article></div></div></section>
-<section class="rules" id="rules"><div class="section-inner"><div class="section-head"><div><div class="eyebrow">02 — HOW TO PLAY</div><h2>基本ルール</h2></div><p class="section-note">現在確認されているルールを掲載。</p></div><div class="rule-grid"><article class="rule"><div class="num">RULE 01</div><h3>サーブミス（サブミ）</h3><p>最初のサーブで消しゴムが落ちた場合はサーブミス。サーブミスは最大2回まで。</p></article><article class="rule"><div class="num">RULE 02</div><h3>キャッチ消しゴム</h3><p>キャッチ消しゴムが落ちた場合、キャッチできれば復活できる。復活は最大3回まで。</p></article><article class="rule"><div class="num">RULE 03</div><h3>キャッチへの妨害</h3><p>キャッチしようとしている人への妨害は認められている。</p></article></div></div></section>
-<section class="events" id="tournament"><div class="section-inner"><div class="section-head"><div><div class="eyebrow">03 — TOURNAMENT</div><h2>月間大会</h2></div><p class="section-note">毎月3回、小規模・大規模・中規模の大会を開催。</p></div><div class="event-row"><div class="event-date">月の第1週</div><div><h3>小規模大会</h3><p>1位：180pt　／　2位：120pt　／　3位：40pt</p></div><span class="tag">SMALL</span></div><div class="event-row"><div class="event-date">月の中旬</div><div><h3>大規模大会</h3><p>1位：240pt　／　2位：180pt　／　3位：100pt</p><p class="subnote">今月は2人チーム戦。来月は個人戦の予定。</p></div><span class="tag">MAJOR</span></div><div class="event-row"><div class="event-date">月の最終週</div><div><h3>中規模大会</h3><p>1位：200pt　／　2位：100pt　／　3位：60pt</p></div><span class="tag">MEDIUM</span></div><p class="small-note">※優勝者へのトロフィー贈呈は、今後の可能性として検討されています。</p></div></section>
-<section class="rank-section" id="ranking"><div class="section-inner"><div class="section-head"><div><div class="eyebrow">04 — RANKING & RANK SYSTEM</div><h2>ランキング・ランク</h2></div><p class="section-note">1ランクにつき100ポイント（100%）で次のランクへ。</p></div><div class="rank-list"><div class="rank-row"><div class="rank-no">01</div><div><div class="rank-name">ピーマン</div><div class="rank-label">現在のランキング 1位</div></div><div class="rank-place">1位</div></div><div class="rank-row"><div class="rank-no">02</div><div><div class="rank-name">石</div><div class="rank-label">現在のランキング 2位</div></div><div class="rank-place">2位</div></div></div><p class="rank-intro">クエストや大会でポイントを獲得できます。各ランクで100ポイントに到達すると昇格します。</p><div class="rank-badges" aria-label="全19ランク"><article class="rank-badge bronze"><span class="badge-art" aria-hidden="true"></span><b>ブロンズ1</b></article><article class="rank-badge bronze"><span class="badge-art" aria-hidden="true"></span><b>ブロンズ2</b></article><article class="rank-badge silver"><span class="badge-art" aria-hidden="true"></span><b>シルバー1</b></article><article class="rank-badge silver"><span class="badge-art" aria-hidden="true"></span><b>シルバー2</b></article><article class="rank-badge gold"><span class="badge-art" aria-hidden="true"></span><b>ゴールド1</b></article><article class="rank-badge gold"><span class="badge-art" aria-hidden="true"></span><b>ゴールド2</b></article><article class="rank-badge platinum"><span class="badge-art" aria-hidden="true"></span><b>プラチナ1</b></article><article class="rank-badge platinum"><span class="badge-art" aria-hidden="true"></span><b>プラチナ2</b></article><article class="rank-badge diamond"><span class="badge-art" aria-hidden="true"></span><b>ダイヤ1</b></article><article class="rank-badge diamond"><span class="badge-art" aria-hidden="true"></span><b>ダイヤ2</b></article><article class="rank-badge elite"><span class="badge-art" aria-hidden="true"></span><b>エリート1</b></article><article class="rank-badge elite"><span class="badge-art" aria-hidden="true"></span><b>エリート2</b></article><article class="rank-badge champion"><span class="badge-art" aria-hidden="true"></span><b>チャンピオン1</b></article><article class="rank-badge champion"><span class="badge-art" aria-hidden="true"></span><b>チャンピオン2</b></article><article class="rank-badge champion"><span class="badge-art" aria-hidden="true"></span><b>チャンピオン3</b></article><article class="rank-badge unreal"><span class="badge-art" aria-hidden="true"></span><b>アンリアル1</b></article><article class="rank-badge unreal"><span class="badge-art" aria-hidden="true"></span><b>アンリアル2</b></article><article class="rank-badge unreal"><span class="badge-art" aria-hidden="true"></span><b>アンリアル3</b></article><article class="rank-badge admin"><span class="badge-art" aria-hidden="true"></span><b>アドミン1</b></article></div><p class="rank-caption">ランクが上がるほど消しゴムの厚み・積層・角の補強が増していく、消しピンズ独自のバッジです。</p></div></section>
-<section class="minister" id="minister"><div class="section-inner"><div class="section-head"><div><div class="eyebrow">06 — INTRODUCTION</div><h2>ケシピン総理大臣</h2></div><p class="section-note">消しピンズを支える大臣。</p></div><div class="minister-card"><div><div class="eyebrow">PRIME MINISTER / OFFICIAL OFFICE</div><h3>高級梨</h3><p>ケシピン総理大臣。<br>消しピンズの運営を代表する役職です。<br>※公式キャラクターは現在設定されていません。</p></div><div class="pear-seal"><div><strong>高級<br>梨</strong><small>PRIME MINISTER</small></div></div></div></div></section>
-<section id="news"><div class="section-inner"><div class="section-head"><div><div class="eyebrow">07 — NEWS</div><h2>お知らせ</h2></div><p class="section-note">消しピンズに関する最新情報。</p></div><div class="news-grid"><article class="news-card"><time>TOURNAMENT</time><h3>月間大会を開催</h3><p>第1週・中旬・最終週に大会を予定しています。</p></article><article class="news-card"><time>RANK SYSTEM</time><h3>ランクポイントについて</h3><p>クエストや大会でポイントを獲得し、ランクアップを目指そう。</p></article><article class="news-card"><time>COMING SOON</time><h3>公式キャラクター</h3><p>公式キャラクターは現在未設定です。決まり次第お知らせします。</p></article></div></div></section>
-<section class="join"><div class="eyebrow">YOUR NEXT SHOT STARTS HERE</div><h2>LET'S PLAY KESHIPINS.</h2><p>フェアに、熱く。<br>最高の一戦を楽しもう。</p><a class="btn" href="#rules">ルールを確認する　↑</a></section>
-</main>
-<footer><div><strong>消しピンズ</strong><br>OFFICIAL SITE</div><div>© KESHI PINS</div></footer>
-<script>
-const rankCards=[...document.querySelectorAll('.rank-badge')];
-function badgeSVG(i){
- const tier=Math.floor(i/2), step=i%2, c='var(--metal)', l='var(--light)', d='var(--dark)';
- const side=tier>=2?`<path d="M17 43 3 35 10 59 25 68 29 58Z" fill="${d}" stroke="${d}" stroke-width="2"/><path d="M83 43 97 35 90 59 75 68 71 58Z" fill="${d}" stroke="${d}" stroke-width="2"/>`:'';
- const fins=tier>=3?`<path d="M20 35 7 20 10 43 25 51Z M80 35 93 20 90 43 75 51Z" fill="${c}" stroke="${d}" stroke-width="2.5"/>`:'';
- const crown=tier>=5?`<path d="M31 20 24 7 42 15 50 3 58 15 76 7 69 20Z" fill="${l}" stroke="${d}" stroke-width="2.5"/>`:'';
- const spikes=tier>=7?`<path d="M16 53 4 49 14 66 25 69 M84 53 96 49 86 66 75 69" fill="none" stroke="${l}" stroke-width="4" stroke-linecap="round"/>`:'';
- const layers=1+Math.max(0,Math.floor((i-1)/3));
- let stack=''; for(let k=layers;k>=1;k--){let y=69+k*3; stack+=`<path d="M24 ${y} 50 ${y+13} 76 ${y} 72 ${y+8} 50 ${y+21} 28 ${y+8}Z" fill="${d}" opacity="${.28+k*.055}" stroke="${d}" stroke-width="1.5"/>`;}
- const rivets=tier>=1?`<g fill="${l}" stroke="${d}" stroke-width="1.5"><circle cx="27" cy="52" r="2.5"/><circle cx="73" cy="52" r="2.5"/></g>`:'';
- const stars=tier>=4?`<path d="m18 76 2.5 5 5.5.8-4 3.8 1 5.4-5-2.6-5 2.6 1-5.4-4-3.8 5.5-.8Z M82 76l2.5 5 5.5.8-4 3.8 1 5.4-5-2.6-5 2.6 1-5.4-4-3.8 5.5-.8Z" fill="${l}" stroke="${d}" stroke-width="1.3"/>`:'';
- const center=`<path d="M50 17 76 31 71 67 50 80 29 67 24 31Z" fill="${d}" stroke="${d}" stroke-width="3"/><path d="M50 21 71 33 67 64 50 75 33 64 29 33Z" fill="${c}" stroke="${l}" stroke-width="2.2"/><path d="M32 34 50 24 68 34 50 44Z" fill="${l}" stroke="${d}" stroke-width="1.8"/><path d="M32 34 50 44 50 69 34 60Z" fill="${c}" stroke="${d}" stroke-width="1.8"/><path d="M50 44 68 34 66 60 50 69Z" fill="${d}" opacity=".72" stroke="${d}" stroke-width="1.8"/><path d="M37 36 50 43 63 36" fill="none" stroke="#fff" stroke-width="2" opacity=".75"/>`;
- const stripe=`<path d="M39 49 50 55 61 49" fill="none" stroke="${l}" stroke-width="3" stroke-linecap="round"/><path d="M39 58 50 64 61 58" fill="none" stroke="${d}" stroke-width="2" opacity=".8"/>`;
- const tierMark=step?`<path d="m50 7 3 5 6 .8-4.5 4.2 1.1 5.8-5.6-2.9-5.6 2.9 1.1-5.8-4.5-4.2 6-.8Z" fill="${l}" stroke="${d}" stroke-width="1.5"/>`:`<circle cx="50" cy="12" r="4" fill="${l}" stroke="${d}" stroke-width="1.5"/>`;
- const eliteHalo=tier>=6?`<path d="M50 1 54 8 62 4 62 13 71 13 66 21 73 27 64 31" fill="none" stroke="${l}" stroke-width="2.5" stroke-linecap="round"/>`:'';
- return `<svg viewBox="0 0 100 100" role="img" aria-label="ランクバッジ"><g>${stack}${side}${fins}${eliteHalo}${crown}${spikes}${center}${stripe}${rivets}${stars}${tierMark}</g></svg>`;
-}
-rankCards.forEach((card,i)=>{const art=card.querySelector('.badge-art');if(art)art.innerHTML=badgeSVG(i);const note=document.createElement('small');note.className='tier-note';note.textContent=['RUBBER / ENTRY','RUBBER / REINFORCED','METAL / CLASS','ARMORED / CLASS','CRYSTAL / CLASS','ELITE / CLASS','CHAMPION / CLASS','MYTHIC / CLASS','SPECIAL / CLASS'][Math.floor(i/2)]||'SPECIAL';card.appendChild(note);});
-document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{const n=document.querySelector('nav');if(n){n.classList.remove('open');const m=document.querySelector('.menu');if(m)m.setAttribute('aria-expanded','false')}}));
+  <div class="topline" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="消しピンズ トップへ">
+        <span class="brand-mark" aria-hidden="true">消</span>
+        <span><span class="brand-name">消しピンズ</span><span class="brand-sub">KESHI PINS ORGANIZATION</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="メインメニュー">
+        <a href="#about">ABOUT</a>
+        <a href="#rules">RULES</a>
+        <a href="#tournaments">TOURNAMENT</a>
+        <a href="#ranking">RANKING</a>
+        <a href="#minister">OFFICE</a>
+        <a href="#news">INFO</a>
+      </nav>
+    </div>
+  </header>
 
-</script>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">THE OFFICIAL KESHI PINS ORGANIZATION</div>
+          <h1>消しピンを、<br><span>もっと熱く。</span></h1>
+          <p class="hero-copy">消しピンズは、消しピンを楽しみ、試合や大会、ランク制度を運営する団体です。活動に関する情報を、このサイトからお知らせします。</p>
+          <div class="hero-actions">
+            <a class="button-link primary" href="#about">団体について　→</a>
+            <a class="button-link" href="#tournaments">大会情報を見る</a>
+          </div>
+        </div>
+        <div class="hero-stamp" aria-label="KESHI PINS 公式">
+          <div><strong>KESHI<br>PINS.</strong><small>OFFICIAL ORGANIZATION</small></div>
+        </div>
+      </div>
+      <div class="hero-index">OFFICIAL INFORMATION</div>
+    </section>
+
+    <div class="ticker" aria-label="消しピンズ公式情報">
+      <div class="ticker-track">KESHI PINS ORGANIZATION　●　RULES &amp; EVENTS　●　MONTHLY TOURNAMENT　●　RANK SYSTEM　●　KESHI PINS ORGANIZATION　●　RULES &amp; EVENTS　●　MONTHLY TOURNAMENT　●　RANK SYSTEM　●　</div>
+    </div>
+
+    <section id="about">
+      <div class="section-inner">
+        <div class="section-head">
+          <div><div class="eyebrow">01 — ABOUT THE ORGANIZATION</div><h2>消しピンズについて。</h2></div>
+          <p class="section-note">消しピンズは、消しピンを楽しむ人たちの活動をまとめる団体です。</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p><strong>消しピンズは「消しピン」という遊びを行う団体の名前です。</strong></p>
+            <p>消しピンの試合や大会を行い、ランクやポイントなどの仕組みを通して、活動を盛り上げています。</p>
+            <p>このサイトでは、消しピンのルール、月間大会の内容、ランク制度、ランキング、団体内の役職などを紹介します。</p>
+            <div class="about-note">※「消しピンズ」は団体名です。「消しピン」は実際に行う遊びの名前です。このサイトでは、2つを区別して表記しています。</div>
+          </div>
+          <article class="feature-card">
+            <span class="card-index">KESHI PINS / ORGANIZATION</span>
+            <h3>ONE COMMUNITY.<br>ONE GAME.<br>EVERY MATCH.</h3>
+            <p>消しピンを楽しむ活動と、その情報を発信します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules" id="rules">
+      <div class="section-inner">
+        <div class="section-head">
+          <div><div class="eyebrow">02 — GAME RULES</div><h2>消しピンのルール。</h2></div>
+          <p class="section-note">団体内で共有されているルールを掲載しています。</p>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card">
+            <div class="rule-number">RULE 01</div>
+            <h3>サーブミス（サブミ）</h3>
+            <p>最初のサーブで消しゴムが落ちた場合は「サーブミス（サブミ）」となります。サーブミスは2回までです。</p>
+          </article>
+          <article class="rule-card">
+            <div class="rule-number">RULE 02</div>
+            <h3>キャッチ消しゴム</h3>
+            <p>キャッチ消しゴムが落ちたとき、キャッチできれば復活できます。復活できる回数は最大3回です。</p>
+          </article>
+          <article class="rule-card">
+            <div class="rule-number">RULE 03</div>
+            <h3>キャッチへの妨害</h3>
+            <p>キャッチしようとしている人への妨害は認められています。</p>
+          </article>
+        </div>
+        <p class="rules-caution">※ここに掲載しているのは、現在確認できているルールです。記載のない場面の扱いは、団体内で共有されている案内を確認してください。</p>
+      </div>
+    </section>
+
+    <section class="tournaments" id="tournaments">
+      <div class="section-inner">
+        <div class="section-head">
+          <div><div class="eyebrow">03 — MONTHLY TOURNAMENTS</div><h2>月間大会。</h2></div>
+          <p class="section-note">毎月、規模の異なる3つの大会を予定しています。順位に応じてランクポイントを獲得できます。</p>
+        </div>
+        <div class="tournament-list">
+          <article class="tournament-row">
+            <div class="tournament-period">月の第1週</div>
+            <div><h3>小規模大会</h3><p>1位：180ポイント　／　2位：120ポイント　／　3位：40ポイント</p></div>
+            <span class="tournament-size">SMALL EVENT</span>
+          </article>
+          <article class="tournament-row">
+            <div class="tournament-period">月の中旬</div>
+            <div><h3>大規模大会</h3><p>1位：240ポイント　／　2位：180ポイント　／　3位：100ポイント</p></div>
+            <span class="tournament-size">MAJOR EVENT</span>
+          </article>
+          <article class="tournament-row">
+            <div class="tournament-period">月の最終週</div>
+            <div><h3>中規模大会</h3><p>1位：200ポイント　／　2位：100ポイント　／　3位：60ポイント</p></div>
+            <span class="tournament-size">MEDIUM EVENT</span>
+          </article>
+        </div>
+        <p class="tournament-footnote">※大会の開催日やチーム戦・個人戦などの形式は、開催ごとの案内を確認してください。優勝者へのトロフィー贈呈は、今後の案として検討されています。</p>
+      </div>
+    </section>
+
+    <section class="ranking" id="ranking">
+      <div class="section-inner">
+        <div class="section-head">
+          <div><div class="eyebrow">04 — RANKING &amp; RANK SYSTEM</div><h2>ランキング・ランク制度。</h2></div>
+          <p class="section-note">クエストや大会でポイントを獲得し、次のランクを目指します。</p>
+        </div>
+        <div class="ranking-summary" aria-label="現在掲載しているランキング">
+          <div class="leader-card"><div class="leader-place">1</div><div class="leader-meta"><small>RANKING / 1ST</small><strong>ピーマン</strong></div></div>
+          <div class="leader-card"><div class="leader-place">2</div><div class="leader-meta"><small>RANKING / 2ND</small><strong>石</strong></div></div>
+        </div>
+        <p class="ranking-note">※ランキングは掲載時点の情報です。順位に変更があった場合は、最新の内容に更新してください。</p>
+        <p class="rank-intro">各ランクで100ポイント（100%）に到達すると、次のランクへ昇格します。ランクは全19段階です。</p>
+        <div class="rank-badges" aria-label="全19ランク">
+          <article class="rank-badge bronze"><span class="badge-art" aria-hidden="true"></span><b>ブロンズ1</b></article>
+          <article class="rank-badge bronze"><span class="badge-art" aria-hidden="true"></span><b>ブロンズ2</b></article>
+          <article class="rank-badge silver"><span class="badge-art" aria-hidden="true"></span><b>シルバー1</b></article>
+          <article class="rank-badge silver"><span class="badge-art" aria-hidden="true"></span><b>シルバー2</b></article>
+          <article class="rank-badge gold"><span class="badge-art" aria-hidden="true"></span><b>ゴールド1</b></article>
+          <article class="rank-badge gold"><span class="badge-art" aria-hidden="true"></span><b>ゴールド2</b></article>
+          <article class="rank-badge platinum"><span class="badge-art" aria-hidden="true"></span><b>プラチナ1</b></article>
+          <article class="rank-badge platinum"><span class="badge-art" aria-hidden="true"></span><b>プラチナ2</b></article>
+          <article class="rank-badge diamond"><span class="badge-art" aria-hidden="true"></span><b>ダイヤ1</b></article>
+          <article class="rank-badge diamond"><span class="badge-art" aria-hidden="true"></span><b>ダイヤ2</b></article>
+          <article class="rank-badge elite"><span class="badge-art" aria-hidden="true"></span><b>エリート1</b></article>
+          <article class="rank-badge elite"><span class="badge-art" aria-hidden="true"></span><b>エリート2</b></article>
+          <article class="rank-badge champion"><span class="badge-art" aria-hidden="true"></span><b>チャンピオン1</b></article>
+          <article class="rank-badge champion"><span class="badge-art" aria-hidden="true"></span><b>チャンピオン2</b></article>
+          <article class="rank-badge champion"><span class="badge-art" aria-hidden="true"></span><b>チャンピオン3</b></article>
+          <article class="rank-badge unreal"><span class="badge-art" aria-hidden="true"></span><b>アンリアル1</b></article>
+          <article class="rank-badge unreal"><span class="badge-art" aria-hidden="true"></span><b>アンリアル2</b></article>
+          <article class="rank-badge unreal"><span class="badge-art" aria-hidden="true"></span><b>アンリアル3</b></article>
+          <article class="rank-badge admin"><span class="badge-art" aria-hidden="true"></span><b>アドミン1</b></article>
+        </div>
+        <p class="rank-caption">ランクが上がるにつれて、消しゴムを思わせる積層や補強の意匠が増していく、消しピンズ独自のバッジです。</p>
+      </div>
+    </section>
+
+    <section class="minister" id="minister">
+      <div class="section-inner">
+        <div class="section-head">
+          <div><div class="eyebrow">05 — ORGANIZATION OFFICE</div><h2>団体の役職。</h2></div>
+          <p class="section-note">消しピンズ内の役職を紹介します。</p>
+        </div>
+        <div class="minister-card">
+          <div>
+            <div class="eyebrow">PRIME MINISTER / KESHI PINS</div>
+            <h3>高級梨</h3>
+            <p><strong>ケシピン総理大臣</strong><br>消しピンズ内の代表的な役職です。</p>
+          </div>
+          <div class="minister-seal" aria-label="高級梨 総理大臣の紋章"><div><strong>高級<br>梨</strong><small>PRIME MINISTER</small></div></div>
+        </div>
+        <p class="minister-disclaimer">※ここでいう「総理大臣」は、消しピンズ内で使われている役職名です。</p>
+      </div>
+    </section>
+
+    <section class="news" id="news">
+      <div class="section-inner">
+        <div class="section-head">
+          <div><div class="eyebrow">06 — INFORMATION</div><h2>お知らせ・案内。</h2></div>
+          <p class="section-note">大会やランク制度について、確認しておきたい情報をまとめています。</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card"><div class="news-label">TOURNAMENT</div><h3>月間大会について</h3><p>小規模大会・大規模大会・中規模大会の3つを予定しています。開催日や形式は、その都度の案内を確認してください。</p></article>
+          <article class="news-card"><div class="news-label">RANK SYSTEM</div><h3>ランクポイントについて</h3><p>クエストや大会でポイントを獲得できます。各ランクで100ポイントに到達すると昇格します。</p></article>
+          <article class="news-card"><div class="news-label">SITE INFORMATION</div><h3>掲載情報について</h3><p>このサイトは消しピンズの活動情報を紹介するページです。内容に変更があった場合は、情報を更新します。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-inner">
+        <div class="eyebrow">KESHI PINS ORGANIZATION</div>
+        <h2>次の一戦へ。</h2>
+        <p>ルールを確認して、消しピンを楽しもう。</p>
+        <a class="button-link" href="#rules">消しピンのルールを確認する　↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>消しピンズ</strong><br>OFFICIAL ORGANIZATION SITE</div>
+    <div class="footer-note">消しピンズは、消しピンを行う団体です。</div>
+  </footer>
+
+  <script>
+    const rankCards = [...document.querySelectorAll('.rank-badge')];
+    function badgeSVG(index) {
+      const tier = Math.floor(index / 2);
+      const step = index % 2;
+      const metal = 'var(--metal)';
+      const light = 'var(--light)';
+      const dark = 'var(--dark)';
+      const side = tier >= 2
+        ? `<path d="M17 43 3 35 10 59 25 68 29 58Z" fill="${dark}" stroke="${dark}" stroke-width="2"/><path d="M83 43 97 35 90 59 75 68 71 58Z" fill="${dark}" stroke="${dark}" stroke-width="2"/>`
+        : '';
+      const fins = tier >= 3
+        ? `<path d="M20 35 7 20 10 43 25 51Z M80 35 93 20 90 43 75 51Z" fill="${metal}" stroke="${dark}" stroke-width="2.5"/>`
+        : '';
+      const crown = tier >= 5
+        ? `<path d="M31 20 24 7 42 15 50 3 58 15 76 7 69 20Z" fill="${light}" stroke="${dark}" stroke-width="2.5"/>`
+        : '';
+      const spikes = tier >= 7
+        ? `<path d="M16 53 4 49 14 66 25 69 M84 53 96 49 86 66 75 69" fill="none" stroke="${light}" stroke-width="4" stroke-linecap="round"/>`
+        : '';
+      const layerCount = 1 + Math.max(0, Math.floor((index - 1) / 3));
+      let layers = '';
+      for (let layer = layerCount; layer >= 1; layer--) {
+        const y = 69 + layer * 3;
+        layers += `<path d="M24 ${y} 50 ${y + 13} 76 ${y} 72 ${y + 8} 50 ${y + 21} 28 ${y + 8}Z" fill="${dark}" opacity="${.28 + layer * .055}" stroke="${dark}" stroke-width="1.5"/>`;
+      }
+      const rivets = tier >= 1
+        ? `<g fill="${light}" stroke="${dark}" stroke-width="1.5"><circle cx="27" cy="52" r="2.5"/><circle cx="73" cy="52" r="2.5"/></g>`
+        : '';
+      const stars = tier >= 4
+        ? `<path d="m18 76 2.5 5 5.5.8-4 3.8 1 5.4-5-2.6-5 2.6 1-5.4-4-3.8 5.5-.8Z M82 76l2.5 5 5.5.8-4 3.8 1 5.4-5-2.6-5 2.6 1-5.4-4-3.8 5.5-.8Z" fill="${light}" stroke="${dark}" stroke-width="1.3"/>`
+        : '';
+      const center = `<path d="M50 17 76 31 71 67 50 80 29 67 24 31Z" fill="${dark}" stroke="${dark}" stroke-width="3"/><path d="M50 21 71 33 67 64 50 75 33 64 29 33Z" fill="${metal}" stroke="${light}" stroke-width="2.2"/><path d="M32 34 50 24 68 34 50 44Z" fill="${light}" stroke="${dark}" stroke-width="1.8"/><path d="M32 34 50 44 50 69 34 60Z" fill="${metal}" stroke="${dark}" stroke-width="1.8"/><path d="M50 44 68 34 66 60 50 69Z" fill="${dark}" opacity=".72" stroke="${dark}" stroke-width="1.8"/><path d="M37 36 50 43 63 36" fill="none" stroke="#fff" stroke-width="2" opacity=".75"/>`;
+      const stripe = `<path d="M39 49 50 55 61 49" fill="none" stroke="${light}" stroke-width="3" stroke-linecap="round"/><path d="M39 58 50 64 61 58" fill="none" stroke="${dark}" stroke-width="2" opacity=".8"/>`;
+      const mark = step
+        ? `<path d="m50 7 3 5 6 .8-4.5 4.2 1.1 5.8-5.6-2.9-5.6 2.9 1.1-5.8-4.5-4.2 6-.8Z" fill="${light}" stroke="${dark}" stroke-width="1.5"/>`
+        : `<circle cx="50" cy="12" r="4" fill="${light}" stroke="${dark}" stroke-width="1.5"/>`;
+      const halo = tier >= 6
+        ? `<path d="M50 1 54 8 62 4 62 13 71 13 66 21 73 27 64 31" fill="none" stroke="${light}" stroke-width="2.5" stroke-linecap="round"/>`
+        : '';
+      return `<svg viewBox="0 0 100 100" role="img" aria-label="ランクバッジ"><g>${layers}${side}${fins}${halo}${crown}${spikes}${center}${stripe}${rivets}${stars}${mark}</g></svg>`;
+    }
+    const tierNotes = ['RUBBER / ENTRY', 'RUBBER / REINFORCED', 'METAL / CLASS', 'ARMORED / CLASS', 'CRYSTAL / CLASS', 'ELITE / CLASS', 'CHAMPION / CLASS', 'MYTHIC / CLASS', 'SPECIAL / CLASS'];
+    rankCards.forEach((card, index) => {
+      const art = card.querySelector('.badge-art');
+      if (art) art.innerHTML = badgeSVG(index);
+      const note = document.createElement('small');
+      note.className = 'tier-note';
+      note.textContent = tierNotes[Math.floor(index / 2)] || 'SPECIAL';
+      card.appendChild(note);
+    });
+
+    const menuButton = document.querySelector('.menu-button');
+    const mainNav = document.querySelector('#main-nav');
+    if (menuButton && mainNav) {
+      menuButton.addEventListener('click', () => {
+        const isOpen = mainNav.classList.toggle('is-open');
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+        menuButton.setAttribute('aria-label', isOpen ? 'メニューを閉じる' : 'メニューを開く');
+        menuButton.textContent = isOpen ? '×' : '☰';
+      });
+      mainNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mainNav.classList.remove('is-open');
+          menuButton.setAttribute('aria-expanded', 'false');
+          menuButton.setAttribute('aria-label', 'メニューを開く');
+          menuButton.textContent = '☰';
+        });
+      });
+    }
+  </script>
 </body>
 </html>
